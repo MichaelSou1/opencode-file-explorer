@@ -3,3 +3,4 @@ name = "Explorer"
 version = "0.4.0"
 contract = "1.23"
 capabilities = ["process", "servers"]
+license = "MIT"

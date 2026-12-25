@@ -51,3 +51,7 @@ Save before quitting or updating. Unsaved edits live in memory. To update, run `
 4. 双击文件直接编辑，按 **⌘S** 写回原文件。Markdown 可用 **Preview / Edit** 切换预览和源码。若磁盘内容已变更，保存会停止，请先复制自己的修改，再用 **Reload** 重新加载。
 
 编辑器支持 2 MiB 以内的 UTF-8 文本。未保存的修改只保留在内存里，退出或更新前请先保存。复制路径和下载不受编辑大小限制。
+
+## License
+
+[MIT License](LICENSE) © 2026 MichaelSou1
